@@ -1,0 +1,15 @@
+{
+  "name": "recallpier",
+  "version": "1.0.0",
+  "description": "A bilingual, offline flashcard studio for daily review and history-free sharing.",
+  "license": "MIT",
+  "main": "src/engine.js",
+  "files": ["src/", "tools/", "examples/", "docs/", "tests/", "index.html", "README.zh-CN.md"],
+  "scripts": {
+    "test": "node --test tests/engine.test.cjs tests/files.test.cjs",
+    "portable": "node tools/inline.cjs",
+    "test:browser": "node tests/browser.cjs"
+  },
+  "engines": {"node": ">=20"},
+  "keywords": ["flashcards", "education", "offline", "spaced-repetition", "markdown", "study"]
+}

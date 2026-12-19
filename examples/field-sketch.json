@@ -1,0 +1,106 @@
+{
+  "format": "recallpier",
+  "version": 1,
+  "id": "d_11111111111111111111111111111111",
+  "title": "Five-minute field sketches",
+  "cards": [
+    {
+      "id": "c_00000000000000000000000000000001",
+      "question": "How can you try several compositions before committing?",
+      "answer": "Draw tiny rectangles and block in the three biggest shapes. Compare the empty spaces as well as the subjects.",
+      "group": "Framing",
+      "star": false,
+      "step": {
+        "due": "2026-12-22",
+        "last": "2026-12-19",
+        "days": 3,
+        "reviews": 1,
+        "misses": 0
+      }
+    },
+    {
+      "id": "c_00000000000000000000000000000002",
+      "question": "Why move the horizon away from the center?",
+      "answer": "A high horizon emphasizes the ground or sea; a low horizon gives more room to the sky. Try both before deciding.",
+      "group": "Framing",
+      "star": true,
+      "step": {
+        "due": "2026-12-19",
+        "last": null,
+        "days": 0,
+        "reviews": 0,
+        "misses": 0
+      }
+    },
+    {
+      "id": "c_00000000000000000000000000000003",
+      "question": "What can you test by squinting at a scene?",
+      "answer": "Fine details disappear, making it easier to see large groups of lighter and darker tones.",
+      "group": "Values",
+      "star": false,
+      "step": {
+        "due": "2026-12-19",
+        "last": null,
+        "days": 0,
+        "reviews": 0,
+        "misses": 0
+      }
+    },
+    {
+      "id": "c_00000000000000000000000000000004",
+      "question": "Which areas should you plan first when using only a pen on white paper?",
+      "answer": "Decide where to leave the paper blank. Once a dark mark is down, the brightest highlights are harder to recover.",
+      "group": "Values",
+      "star": false,
+      "step": {
+        "due": "2026-12-19",
+        "last": null,
+        "days": 0,
+        "reviews": 0,
+        "misses": 0
+      }
+    },
+    {
+      "id": "c_00000000000000000000000000000005",
+      "question": "What is hatching?",
+      "answer": "A group of roughly parallel strokes. Closer lines usually create a darker impression.",
+      "group": "Texture",
+      "star": false,
+      "step": {
+        "due": "2026-12-19",
+        "last": null,
+        "days": 0,
+        "reviews": 0,
+        "misses": 0
+      }
+    },
+    {
+      "id": "c_00000000000000000000000000000006",
+      "question": "How can a few pen marks suggest the rhythm of waves?",
+      "answer": "Vary the length and spacing of short, nearly horizontal strokes.\nLeave some gaps for the brightest reflections.",
+      "group": "Texture",
+      "star": false,
+      "step": {
+        "due": "2026-12-19",
+        "last": null,
+        "days": 0,
+        "reviews": 0,
+        "misses": 0
+      }
+    },
+    {
+      "id": "c_00000000000000000000000000000007",
+      "question": "When is a five-minute sketch finished?",
+      "answer": "When the timer rings. Write down one observation worth remembering and move to the next page.",
+      "group": "Texture",
+      "star": false,
+      "step": {
+        "due": "2026-12-19",
+        "last": null,
+        "days": 0,
+        "reviews": 0,
+        "misses": 0
+      }
+    }
+  ]
+}
