@@ -6,6 +6,8 @@
 
 ![RecallPier study desk showing an original illustrated coastal deck, ten cards due today and a seven-day workload chart](docs/desktop-en.png)
 
+**Language links.** Open `recallpier.html?lang=zh-CN` or append `?lang=en` to the editor URL to choose the initial UI language. Without a recognised value the usual default applies. The language switch stays available.
+
 ## Start with ten cards
 
 Open **index.html** in a modern desktop browser. No install, server, account, external fonts or connection. The first deck, *Coastal Field Notes*, is an original set of 32 short explanations about the coast. Ten questions are due immediately. The other 22 unlock for grading across seven days. **Library → Browse** opens every card right away without changing the schedule.

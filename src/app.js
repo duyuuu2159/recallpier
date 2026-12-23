@@ -6,7 +6,11 @@
   const KEY = "recallpier:studio:1";
   const grades = E.grades;
   const art = [0,1,2,3].map(i => Art.panorama(i));
-  let lang = navigator.language.toLowerCase().startsWith("zh") ? "zh" : "en";
+  const linkedLocale = new URLSearchParams(location.search).get("lang")?.toLowerCase();
+  const linkedLanguage = ["zh", "zh-cn", "zh-hans"].includes(linkedLocale) ? "zh"
+    : linkedLocale === "en" ? "en" : null;
+  let preference = navigator.language.toLowerCase().startsWith("zh") ? "zh" : "en";
+  let lang = linkedLanguage ?? preference;
   let date = E.today(), decks, active, previous = null, storage = "ok";
   let tab = "study", grouping = null, favorites = false, query = "";
   let undo = [], back = false, peek = -1, chosen = date, page = 0;
@@ -90,7 +94,8 @@
             new Set(all.map(d => d.id)).size !== all.length || !all.some(d => d.id === state.active)) throw Error();
         decks = all;
         active = state.active;
-        lang = state.lang;
+        preference = state.lang;
+        lang = linkedLanguage ?? preference;
         return;
       }
     } catch {
@@ -104,7 +109,7 @@
     if (["conflict","invalid","blocked"].includes(storage)) return;
     try {
       if (localStorage.getItem(KEY) !== previous) { storage = "conflict"; return; }
-      const json = JSON.stringify({version:1, lang, active, decks});
+      const json = JSON.stringify({version:1, lang:preference, active, decks});
       localStorage.setItem(KEY,json);
       previous = json;
       storage = "ok";
@@ -640,7 +645,7 @@
     const id = btn.id, data = btn.dataset;
     if (id === "close" || id === "cancel") { dismiss(); return; }
     if (id === "lang") {
-      lang = t("zh","en"); persist(); render(true); return;
+      lang = t("zh","en"); preference = lang; persist(); render(true); return;
     }
     if (["study","library","forecast"].includes(id)) { navigate(id); return; }
     if (id === "decks") { manage(); return; }
