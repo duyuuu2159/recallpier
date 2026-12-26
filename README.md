@@ -1,3 +1,5 @@
+> **Development has moved.** [Open the maintained project](https://github.com/duyuuu2159/duyu-offline/tree/main/apps/recallpier). This repository preserves the original versions and history.
+
 # RecallPier
 
 [简体中文](README.zh-CN.md) · [Scheduling & file format](docs/model.md) · [Example decks](examples/) · [MIT](LICENSE)
